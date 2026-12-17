@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#F6F4EE">
+<meta name="color-scheme" content="light dark">
+<script src="js/theme-init.js"></script>
+<title>Ligne — TanaBus</title>
+<link rel="stylesheet" href="vendor/leaflet/leaflet.css">
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/themes.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/components.css">
+</head>
+<body data-page="lines">
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="topbar" id="topbar"></header>
+<main class="map-page" id="main">
+  <div class="panel">
+    <div class="floating" id="floating"></div>
+    <section class="sheet" id="sheet" aria-label="Détail de la ligne"><button class="sheet__handle" id="sheet-handle" type="button" aria-label="Agrandir ou réduire le panneau"></button><div class="sheet__body" id="sheet-body"></div></section>
+  </div>
+  <div class="map" id="map" role="region" aria-label="Carte de la ligne"></div>
+</main>
+<div class="sr-only" aria-live="polite" id="live"></div>
+<nav class="tabbar" id="tabbar"></nav>
+<script src="vendor/leaflet/leaflet.js"></script>
+<script type="module" src="js/pages/line.js"></script>
+</body>
+</html>

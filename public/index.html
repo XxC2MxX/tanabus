@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#F6F4EE">
+<meta name="color-scheme" content="light dark">
+<script src="js/theme-init.js"></script>
+<title>Itinéraire — TanaBus</title>
+<link rel="stylesheet" href="vendor/leaflet/leaflet.css">
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/themes.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/components.css">
+</head>
+<body data-page="route">
+<a class="skip" href="#search-form">Aller à la recherche</a>
+<header class="topbar" id="topbar"></header>
+<main class="map-page" id="main"><h1 class="sr-only">Itinéraire en bus à Antananarivo</h1>
+  <div class="panel">
+    <div class="floating" id="floating">
+      <form class="card card--float search" id="search-form" novalidate>
+        <div class="search__rail" aria-hidden="true"><span class="dot-from"></span><span class="dot-sep"></span><span class="dot-sep"></span><span class="dot-sep"></span><span class="dot-to"></span></div>
+        <div class="search__fields">
+          <div class="field-row" id="row-from"><label for="in-from">Départ</label><input id="in-from" type="text" autocomplete="off" role="combobox" aria-expanded="false" aria-autocomplete="list" aria-controls="list-from" placeholder="Arrêt ou quartier" enterkeyhint="next"><div class="suggest" id="list-from" role="listbox" aria-label="Suggestions de départ" hidden></div></div>
+          <div class="field-row" id="row-to"><label for="in-to">Arrivée</label><input id="in-to" type="text" autocomplete="off" role="combobox" aria-expanded="false" aria-autocomplete="list" aria-controls="list-to" placeholder="Où allez-vous ?" enterkeyhint="search"><div class="suggest" id="list-to" role="listbox" aria-label="Suggestions d'arrivée" hidden></div></div>
+        </div>
+        <button class="icon-btn search__swap" type="button" id="swap" aria-label="Inverser départ et arrivée"></button>
+      </form>
+      <div class="chips" id="chips" style="display:flex;gap:8px;flex-wrap:wrap"></div>
+    </div>
+    <section class="sheet" id="sheet" aria-label="Résultats">
+      <button class="sheet__handle" id="sheet-handle" type="button" aria-label="Agrandir ou réduire le panneau"></button>
+      <div class="sheet__body" id="sheet-body"></div>
+    </section>
+  </div>
+  <div class="map" id="map" role="region" aria-label="Carte"></div>
+</main>
+<nav class="tabbar" id="tabbar"></nav>
+<div class="sr-only" aria-live="polite" id="live"></div>
+<script src="vendor/leaflet/leaflet.js"></script>
+<script type="module" src="js/pages/home.js"></script>
+</body>
+</html>

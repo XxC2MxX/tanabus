@@ -1,0 +1,68 @@
+RAPPORT DE QUALITÉ DES DONNÉES (généré par tools/build_database.py)
+
+1. Routes exclues (moins de 2 arrêts) : 6
+   - route 12362604 : 183-Anosy / Ligne_183_Anosy_R
+   - route 12374246 : 162-67Ha / Ligne_162_67Ha_A
+   - route 19997672 : None / None
+   - route 8203526 : G-Antanetikely / Ligne G_Antanetikely_A
+   - route 8210183 : D_Ambodifasina_Ivato / Ligne_D_Ambodifasina_Ivato_A
+   - route 11578306 : Ligne 017 / None
+
+2. Lignes avec un trou > 2 km entre deux arrêts consécutifs (arrêts manquants ou ordre faux) : 8
+   - 7.8 km : route 8212703 E-ALASORA-KOLOINA / Ligne_E-ALASORA_KOLOINA_R
+   - 7.8 km : route 8193362 E-ALASORA-KOFIATRA / Ligne_E-ALASORA_KOFIATRA_R
+   - 5.6 km : route 8429997 194_Analamahitsy / Ligne_194_Analamahitsy_R
+   - 4.8 km : route 8220587 H-Talata / Ligne H_Talata Volonondry_ R
+   - 2.2 km : route 8207961 163-Maki / Ligne_163_Maki_A
+   - 2.2 km : route 5973061 163-67Ha / Ligne_163_67Ha_A
+   - 2.1 km : route 8208241 163-67Ha / Ligne_163_67Ha_R
+   - 2.1 km : route 7608266 163-Maki / Ligne_163_Maki_R
+
+3. Lignes avec un seul sens renseigné (aller OU retour manquant) : 28
+   109-Anosy, 114_Ambohijanahary, 123-Manga, 123-Mena, 126_67Ha, 133, 133_Ambohimamory, 133_Hopitaly, 140-Maki, 141-Manga, 147-D_Manga, 147-D_Mena, 147-Manga, 147-Mena, 147Bis-Manga, 147Bis-Mena, 154_A_Vassacos, 163-Ambohimangakely, 166, 166 Ankatso, 187 -67Ha, 194-Ambohimangakely, D_Ambodifasina_Ivato, G-Alakamisy_Fenoarivo, H_Sabotsy_Mascar, J_Ambohimangidy, J_Ankaditany, KOFIMI
+
+4. Lignes sans origine ou destination : 4
+   Ambohidratrimo, Ambohitrimanjaka, D, Mahitsy
+
+5. Stations sans aucun nom (nom provisoire « Près de ... ») : 10
+   - station 18 (-18.88689, 47.48693) Près de Poteaux double
+   - station 59 (-18.83514, 47.48691) Près de Tranonjiro
+   - station 135 (-18.83902, 47.48172) Près de Ambohibao_Vavahady
+   - station 137 (-18.84437, 47.47548) Près de Ambohibao
+   - station 270 (-18.84314, 47.58014) Près de Andranovelona
+   - station 271 (-18.84165, 47.58550) Près de Bicyclette
+   - station 327 (-18.85704, 47.55469) Près de Manjaka/Somacou
+   - station 359 (-18.84247, 47.58363) Près de Bicyclette
+   - station 385 (-18.94846, 47.47808) Près de Mahatazana
+   - station 398 (-18.94282, 47.47826) Près de Mahatazana
+
+6. Réseau : 5 sous-réseau(x) non reliés entre eux ; principal = 373 stations sur 400
+   - hors réseau principal : station 118 Anosizato Andrefana
+   - hors réseau principal : station 131 Anosizato Coca
+   - hors réseau principal : station 132 Antanimenakely
+   - hors réseau principal : station 265 Sampanan'ny Fiangonana
+   - hors réseau principal : station 266 Tsenakely
+   - hors réseau principal : station 267 Andranovelona Jedidia
+   - hors réseau principal : station 268 Tetezana
+   - hors réseau principal : station 269 Paompy
+   - hors réseau principal : station 270 Près de Andranovelona
+   - hors réseau principal : station 271 Près de Bicyclette
+   - hors réseau principal : station 272 EPP
+   - hors réseau principal : station 289 Antsenakely
+   - hors réseau principal : station 290 Maromizaha
+   - hors réseau principal : station 291 Ambolomborona
+   - hors réseau principal : station 292 Soalandy
+   - hors réseau principal : station 300 Ambodifasina Bar
+   - hors réseau principal : station 301 Ambodifasina Sampanana
+   - hors réseau principal : station 302 Ambodifasina Tany malalaka
+   - hors réseau principal : station 303 Tongasoa
+   - hors réseau principal : station 357 Andranovelona
+   - hors réseau principal : station 358 Andranovelona
+   - hors réseau principal : station 359 Près de Bicyclette
+   - hors réseau principal : station 385 Près de Mahatazana
+   - hors réseau principal : station 386 Mahatazana
+   - hors réseau principal : station 387 Pompe
+   - hors réseau principal : station 398 Près de Mahatazana
+   - hors réseau principal : station 400 Terminus J Ambohimangidy
+
+7. Arrêts du fichier source jamais utilisés par une ligne : 505 (ignorés)

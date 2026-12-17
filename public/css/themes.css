@@ -1,0 +1,203 @@
+/* GÉNÉRÉ par tools/build_themes.py : ne pas modifier à la main. */
+/* Plan de réseau — Le thème d'origine : papier chaud et encre bleu nuit. */
+:root[data-theme="reseau"] {
+  --ink: #0B1B33;
+  --ink-muted: #475569;
+  --paper: #F6F4EE;
+  --surface: #FFFFFF;
+  --rule: #D9D5C9;
+  --blue: #2563EB;
+  --blue-tint: #E8EEFC;
+  --blue-strong: #1D4ED8;
+  --orange: #C2410C;
+  --danger: #B42318;
+  --success: #15803D;
+  --line-walk: #9AA5B5;
+  --on-blue: #FFFFFF;
+  --on-danger: #FFFFFF;
+  --on-success: #FFFFFF;
+  --map-bg: #EFEBDD;
+  --map-filter: none;
+  --focus: #0B1B33;
+  color-scheme: light;
+}
+/* Nuit — Bleu profond, reposant le soir. */
+:root[data-theme="nuit"] {
+  --ink: #F2F4F8;
+  --ink-muted: #A8B3C5;
+  --paper: #0A1424;
+  --surface: #13233B;
+  --rule: #2A3B57;
+  --blue: #6B9BFF;
+  --blue-tint: #1B2F57;
+  --blue-strong: #9DBBFF;
+  --orange: #C2410C;
+  --danger: #FF8A80;
+  --success: #4ADE80;
+  --line-walk: #6C7B93;
+  --on-blue: #0A1424;
+  --on-danger: #0B1B33;
+  --on-success: #0B1B33;
+  --map-bg: #162338;
+  --map-filter: invert(1) hue-rotate(180deg) brightness(.92) contrast(.9);
+  --focus: #F2F4F8;
+  color-scheme: dark;
+}
+/* Océan Indien — Bleus clairs et corail, comme la côte. */
+:root[data-theme="ocean"] {
+  --ink: #0A2540;
+  --ink-muted: #3F5A70;
+  --paper: #EEF5F8;
+  --surface: #FFFFFF;
+  --rule: #CBDDE6;
+  --blue: #0369A1;
+  --blue-tint: #DDEEF7;
+  --blue-strong: #075985;
+  --orange: #BE123C;
+  --danger: #B42318;
+  --success: #15803D;
+  --line-walk: #9AA5B5;
+  --on-blue: #FFFFFF;
+  --on-danger: #FFFFFF;
+  --on-success: #FFFFFF;
+  --map-bg: #E3EEF2;
+  --map-filter: none;
+  --focus: #0A2540;
+  color-scheme: light;
+}
+/* Terre rouge — Brique de la latérite et vert de rizière. */
+:root[data-theme="laterite"] {
+  --ink: #2A1710;
+  --ink-muted: #6B4A3A;
+  --paper: #F2DFD0;
+  --surface: #FFF9F4;
+  --rule: #DDC4AE;
+  --blue: #9A3412;
+  --blue-tint: #F5D9C6;
+  --blue-strong: #7C2D12;
+  --orange: #166534;
+  --danger: #B42318;
+  --success: #15803D;
+  --line-walk: #9AA5B5;
+  --on-blue: #FFFFFF;
+  --on-danger: #FFFFFF;
+  --on-success: #FFFFFF;
+  --map-bg: #EBD8C6;
+  --map-filter: none;
+  --focus: #2A1710;
+  color-scheme: light;
+}
+/* Rizière — Verts frais et accent ambre. */
+:root[data-theme="riziere"] {
+  --ink: #11291A;
+  --ink-muted: #44604C;
+  --paper: #F0F5EC;
+  --surface: #FFFFFF;
+  --rule: #CFDCC9;
+  --blue: #166534;
+  --blue-tint: #DCEFD9;
+  --blue-strong: #14532D;
+  --orange: #B45309;
+  --danger: #B42318;
+  --success: #15803D;
+  --line-walk: #9AA5B5;
+  --on-blue: #FFFFFF;
+  --on-danger: #FFFFFF;
+  --on-success: #FFFFFF;
+  --map-bg: #E6EEDF;
+  --map-filter: none;
+  --focus: #11291A;
+  color-scheme: light;
+}
+/* Jacaranda — Violets clairs, inspirés des jacarandas de la ville. */
+:root[data-theme="jacaranda"] {
+  --ink: #241942;
+  --ink-muted: #5B4C7A;
+  --paper: #F6F2FA;
+  --surface: #FFFFFF;
+  --rule: #DDD3EA;
+  --blue: #6D28D9;
+  --blue-tint: #EAE0F8;
+  --blue-strong: #5B21B6;
+  --orange: #BE185D;
+  --danger: #B42318;
+  --success: #15803D;
+  --line-walk: #9AA5B5;
+  --on-blue: #FFFFFF;
+  --on-danger: #FFFFFF;
+  --on-success: #FFFFFF;
+  --map-bg: #EDE7F3;
+  --map-filter: none;
+  --focus: #241942;
+  color-scheme: light;
+}
+/* Crépuscule — Violet profond et accents rose. */
+:root[data-theme="crepuscule"] {
+  --ink: #F3EEFA;
+  --ink-muted: #B5A8C9;
+  --paper: #17121F;
+  --surface: #231B30;
+  --rule: #3A2F4D;
+  --blue: #B69CFF;
+  --blue-tint: #34285A;
+  --blue-strong: #CDBBFF;
+  --orange: #BE185D;
+  --danger: #FF8A80;
+  --success: #4ADE80;
+  --line-walk: #6C7B93;
+  --on-blue: #17121F;
+  --on-danger: #0B1B33;
+  --on-success: #0B1B33;
+  --map-bg: #1D1629;
+  --map-filter: invert(1) hue-rotate(180deg) brightness(.92) contrast(.9);
+  --focus: #F3EEFA;
+  color-scheme: dark;
+}
+/* Minuit — Noir pur : sobre, et économe sur un écran OLED. */
+:root[data-theme="minuit"] {
+  --ink: #F4F4F6;
+  --ink-muted: #A1A1AA;
+  --paper: #000000;
+  --surface: #0D0D12;
+  --rule: #2A2A33;
+  --blue: #7CA9FF;
+  --blue-tint: #14213D;
+  --blue-strong: #A9C5FF;
+  --orange: #C2410C;
+  --danger: #FF8A80;
+  --success: #4ADE80;
+  --line-walk: #6C7B93;
+  --on-blue: #000000;
+  --on-danger: #0B1B33;
+  --on-success: #0B1B33;
+  --map-bg: #0B0B0F;
+  --map-filter: invert(1) hue-rotate(180deg) brightness(.92) contrast(.9);
+  --focus: #F4F4F6;
+  color-scheme: dark;
+}
+/* Contraste élevé — Noir sur blanc, bordures nettes, lisibilité maximale. */
+:root[data-theme="contraste"] {
+  --ink: #000000;
+  --ink-muted: #333333;
+  --paper: #FFFFFF;
+  --surface: #FFFFFF;
+  --rule: #000000;
+  --blue: #0033CC;
+  --blue-tint: #E6ECFF;
+  --blue-strong: #002299;
+  --orange: #A93A00;
+  --danger: #B00020;
+  --success: #006B2E;
+  --line-walk: #595959;
+  --on-blue: #FFFFFF;
+  --on-danger: #FFFFFF;
+  --on-success: #FFFFFF;
+  --map-bg: #F2F2F2;
+  --map-filter: none;
+  --focus: #000000;
+  color-scheme: light;
+}
+
+/* Contraste élevé : bordures plus marquées */
+:root[data-theme="contraste"] .btn--ghost, :root[data-theme="contraste"] .icon-btn, :root[data-theme="contraste"] .chip { border: 2px solid #000; box-shadow: none; }
+:root[data-theme="contraste"] .card, :root[data-theme="contraste"] .field input { border-width: 2px; }

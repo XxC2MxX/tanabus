@@ -1,0 +1,75 @@
+/* TanaBus — design system : jetons (valeurs du thème « Plan de réseau » ; les autres thèmes sont dans themes.css) (couleurs, typographie, espacements).
+   Direction « Plan de réseau » : signalétique de transport, style suisse, papier chaud + encre bleu nuit.
+   Contrastes vérifiés (WCAG AA) : texte/papier 15,6:1 ; texte secondaire 6,9:1 ; blanc sur bleu 5,2:1 ; blanc sur orange 5,2:1 ; bleu sur papier 4,7:1. */
+:root {
+  /* Couleurs de base */
+  --ink: #0B1B33;
+  --ink-muted: #475569;
+  --paper: #F6F4EE;
+  --surface: #FFFFFF;
+  --rule: #D9D5C9;
+
+  /* Couleurs d'action */
+  --blue: #2563EB;
+  --blue-tint: #E8EEFC;
+  --blue-strong: #1D4ED8; /* texte bleu sur fond teinté (6,0:1) */
+  --orange: #C2410C;
+  --teal: #0E7490;
+
+  /* Couleurs de lignes (itinéraires) : différentes en luminosité, pas seulement en teinte */
+  --line-1: #2563EB;
+  --line-2: #C2410C;
+  --line-3: #0E7490;
+  --line-4: #7E22CE;
+  --line-walk: #9AA5B5;
+
+  /* États */
+  --danger: #B42318;
+  --success: #15803D;
+  --focus: #0B1B33;
+  --on-blue: #FFFFFF;     /* texte sur --blue */
+  --on-danger: #FFFFFF;
+  --on-success: #FFFFFF;
+
+  /* Carte */
+  --map-bg: #EFEBDD;
+  --map-filter: none;
+  color-scheme: light;
+
+  /* Typographie */
+  --font-display: 'Lexend', system-ui, sans-serif;
+  --font-body: 'Source Sans 3', system-ui, sans-serif;
+  --text-xs: 0.8125rem;   /* 13px : libellés, aides */
+  --text-sm: 0.9375rem;   /* 15px */
+  --text-md: 1rem;        /* 16px : texte courant */
+  --text-lg: 1.125rem;
+  --text-xl: 1.5rem;
+  --text-2xl: 2rem;
+  --text-num: 1.875rem;   /* durées */
+  --leading: 1.5;
+
+  /* Espacements (base 4px) */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+
+  /* Formes */
+  --radius-badge: 6px;
+  --radius-control: 10px;
+  --radius-card: 14px;
+
+  /* Interaction */
+  --touch: 44px;          /* taille minimale d'une cible tactile */
+  --tabbar-h: 68px;
+  --ease: cubic-bezier(0.2, 0, 0, 1);
+  --dur-fast: 120ms;
+  --dur: 200ms;
+
+  /* Mise en page */
+  --content-max: 1280px;
+  --panel-w: 420px;
+}

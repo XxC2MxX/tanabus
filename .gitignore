@@ -1,0 +1,18 @@
+# Réglages personnels et secrets
+config/config.local.php
+.env
+
+# Fichiers générés / système
+*.zip
+*.log
+.DS_Store
+Thumbs.db
+__pycache__/
+.vscode/
+.idea/
+
+# Notes de travail (restent en local)
+PROJECT_CONTEXT.md
+TASKS.md
+CHANGELOG.md
+NEXT_STEPS.md
